@@ -8,4 +8,5 @@
 * **Constructor Privado y Holder Estático:** Garantiza la existencia de una única copia en memoria con instanciación controlada.
 * **Gestión de Paletas (** **cambiarTema()** **,** **obtenerColores()** **):** Controla las modificaciones del estado a través de métodos sincronizados y entrega la configuración de colores mediante mapas inmutables (`Map.of`), previniendo que vistas individuales alteren las propiedades de diseño de la aplicación.
 
-* <img width="1280" height="292" alt="captura" src="https://github.com/user-attachments/assets/7091348e-2a98-4e58-8e5d-eb993f530af4" />
+*<img width="1280" height="226" alt="captura" src="https://github.com/user-attachments/assets/0a6b8444-984b-4286-8045-c9d3439b4c12" />
+
